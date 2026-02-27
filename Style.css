@@ -1,0 +1,128 @@
+.tatcha-navbar .nav-link {
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #1e2d2f;
+}
+.tatcha {
+  font-family: "Times New Roman", serif;
+  font-size: 28px;
+  text-align: center;
+  letter-spacing: 4px;
+  color: #552389 !important;
+}
+.p1{
+    position: absolute;
+  left: 240px;
+  top: 380px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+  z-index: 1;
+}
+.p2{
+    position: absolute;
+  left: 200px;
+  top: 420px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+  z-index: 2;
+}
+.p3{
+  position: absolute;
+  left: 150px;
+  top: 520px;
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+  z-index: 3;
+}
+.btn1{
+    position: absolute;
+  left: 280px;
+  top: 600px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  z-index: 3;
+}
+
+/* carusel s */
+.carousel img {
+  background: #f3f3f3;
+  padding: 20px;
+}
+
+h6 {
+  font-weight: 600;
+}
+
+.btn-outline-dark {
+  border-radius: 0;
+  font-size: 14px;
+}
+/* Title */
+.tatcha-title {
+  font-family: "Georgia", serif;
+  font-size: 32px;
+}
+
+/* Purple boxes */
+.benefit-box {
+  background: #b6a2de;   /* soft purple */
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Icons */
+.benefit-box img {
+  /* width: 60px; */
+  width: 100%;
+  /* filter: brightness(0) invert(1); makes icons white */
+}
+
+/* Text */
+.benefit-text {
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+.benefit-box {
+  transition: transform 0.3s ease;
+}
+
+.benefit-box:hover {
+  transform: translateY(-6px);
+}
+.hero-section {
+  min-height: 100vh;
+  /* background: url("C:\Bootstrap\Bootstrap_Website_pic\Longevity.png") center/cover no-repeat; */
+}
+
+.hero-box {
+  /* background: rgba(255, 255, 255, 0.75); */
+  background-color: #f3f3f3;
+  opacity: 0.75;
+  padding: 60px 40px;
+}
+
+.hero-title {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  color: #1e4fd8;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.hero-link {
+  font-weight: 600;
+  text-decoration: underline;
+  color: #000;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bag</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons"> 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+<link rel="stylesheet" href="Footer.css">
+
+</head>
+<body>
+    <!-- Cart Icon -->
+<i class="bi bi-bag fs-4 cursor-pointer"
+   data-bs-toggle="offcanvas"
+   data-bs-target="#cartOffcanvas"></i>
+
+<!-- Offcanvas -->
+<div class="offcanvas offcanvas-end" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5>Your Bag (0 Item)</h5>
+    <i class="bi bi-x-lg cursor-pointer"
+       data-bs-dismiss="offcanvas"></i>
+  </div>
+
+  <div class="offcanvas-body">
+    Your bag is empty.
+  </div>
+</div>
+<!-- start -->
+ <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Your Bag (0 Item)</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body">
+
+    <p>You have no items in your shopping bag.</p>
+
+    <hr>
+
+    <h6 class="fw-bold mb-3">Try These Products</h6>
+
+    <!-- Product 1 -->
+    <div class="d-flex mb-3">
+      <img src="https://via.placeholder.com/80"
+           class="img-fluid me-3" alt="">
+      <div class="flex-grow-1">
+        <h6 class="mb-1">The Longevity Duo</h6>
+        <small class="text-muted">Exclusive Value Kit</small><br>
+        <strong>Set | $139</strong>
+      </div>
+      <button class="btn btn-outline-secondary btn-sm rounded-circle">+</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="d-flex mb-3">
+      <img src="https://via.placeholder.com/80"
+           class="img-fluid me-3" alt="">
+      <div class="flex-grow-1">
+        <h6 class="mb-1">Boosted Longevity Trio</h6>
+        <small class="text-muted">Exclusive Value Kit</small><br>
+        <strong>Set | $219</strong>
+      </div>
+      <button class="btn btn-outline-secondary btn-sm rounded-circle">+</button>
+    </div>
+
+  </div>
+</div>
+<!-- end -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+ integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>
